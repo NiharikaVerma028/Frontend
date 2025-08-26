@@ -1,0 +1,251 @@
+{
+  "product": [
+    {
+      "id": "1",
+      "name": "Smart TV 55\" 4K",
+      "category": "Electronics",
+      "price": 58.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "55-inch Smart TV with 4K resolution, HDR, and streaming apps.",
+      "rating": 4.5,
+      "stock": 15,
+      "review": [
+        {
+          "user": "Niharika",
+          "rating": 5,
+          "comment": "Great product!"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Wireless Bluetooth Headphones",
+      "category": "Electronics",
+      "price": 99.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "Over-ear wireless headphones with noise cancellation and long battery life.",
+      "rating": 4.2,
+      "stock": 30,
+      "review": []
+    },
+    {
+      "id": "3",
+      "name": "Running Shoes",
+      "category": "Clothing",
+      "price": 79.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "Comfortable running shoes for men and women, perfect for sports and casual wear.",
+      "rating": 4,
+      "stock": 25,
+      "review": []
+    },
+    {
+      "id": "4",
+      "name": "Coffee Maker",
+      "category": "Home & Kitchen",
+      "price": 49.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "Automatic drip coffee maker with 12-cup capacity and programmable timer.",
+      "rating": 4.3,
+      "stock": 20,
+      "review": []
+    },
+    {
+      "id": "5",
+      "name": "Laptop Backpack",
+      "category": "Accessories",
+      "price": 39.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "Water-resistant laptop backpack with multiple compartments for travel and work.",
+      "rating": 4.1,
+      "stock": 40,
+      "review": []
+    },
+    {
+      "id": "6",
+      "name": "Smartphone X Pro",
+      "category": "Electronics",
+      "price": 899.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "Latest smartphone with OLED display, 128GB storage, and dual cameras.",
+      "rating": 4.7,
+      "stock": 10,
+      "review": []
+    },
+    {
+      "id": "7",
+      "name": "LED Desk Lamp",
+      "category": "Home & Kitchen",
+      "price": 29.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "Adjustable LED desk lamp with touch control and brightness settings.",
+      "rating": 4,
+      "stock": 35,
+      "review": []
+    },
+    {
+      "id": "8",
+      "name": "Men's Casual Shirt",
+      "category": "Clothing",
+      "price": 25.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "Cotton casual shirt suitable for office and casual wear.",
+      "rating": 3.9,
+      "stock": 50,
+      "review": []
+    },
+    {
+      "id": "9",
+      "name": "Gaming Mouse",
+      "category": "Electronics",
+      "price": 49.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "Ergonomic gaming mouse with RGB lighting and programmable buttons.",
+      "rating": 4.4,
+      "stock": 18,
+      "review": []
+    },
+    {
+      "id": "10",
+      "name": "Stainless Steel Water Bottle",
+      "category": "Accessories",
+      "price": 19.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "Insulated stainless steel bottle keeping drinks cold or hot for hours.",
+      "rating": 4.2,
+      "stock": 60,
+      "review": []
+    }
+  ],
+  "user": [
+    {
+      "id": "1",
+      "name": "Niharika",
+      "email": "niharika@gmail.com",
+      "password": "67890"
+    },
+    {
+      "id": "9c41",
+      "name": "Nihar",
+      "email": "n@gmail.com",
+      "password": "12345"
+    }
+  ],
+  "orders": [
+    {
+      "id": "52dd",
+      "shipping": {
+        "name": "Niharika ",
+        "address": "LIG",
+        "city": "Indore",
+        "zip": "452011"
+      },
+      "cartItems": [],
+      "paymentMode": "card",
+      "payment": {
+        "card": "678900987678",
+        "expiry": "2025",
+        "cvv": "2345"
+      },
+      "total": 0,
+      "date": "2025-08-19T05:09:22.863Z",
+      "status": "delivered"
+    }
+  ],
+  "wishlist": [
+    {
+      "id": "1",
+      "name": "Smart TV 55\" 4K",
+      "category": "Electronics",
+      "price": 58.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "55-inch Smart TV with 4K resolution, HDR, and streaming apps.",
+      "rating": 4.5,
+      "stock": 15,
+      "review": [
+        {
+          "user": "Niharika",
+          "rating": 5,
+          "comment": "Great product!"
+        }
+      ],
+      "productId": "1",
+      "userEmail": "niharika@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "Wireless Bluetooth Headphones",
+      "category": "Electronics",
+      "price": 99.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "Over-ear wireless headphones with noise cancellation and long battery life.",
+      "rating": 4.2,
+      "stock": 30,
+      "review": [],
+      "productId": "2",
+      "userEmail": "n@gmail.com"
+    }
+  ],
+  "cart": [
+    {
+      "id": "1",
+      "name": "Smart TV 55\" 4K",
+      "category": "Electronics",
+      "price": 58.99,
+      "image": "/assets/images/tv.jpg",
+      "description": "55-inch Smart TV with 4K resolution, HDR, and streaming apps.",
+      "rating": 4.5,
+      "stock": 15,
+      "review": [
+        {
+          "user": "Niharika",
+          "rating": 5,
+          "comment": "Great product!"
+        }
+      ],
+      "quantity": 1
+    }
+  ],
+  "reviews": [
+    {
+      "id": "7942",
+      "user": "Anonymous",
+      "rating": 1,
+      "comment": "Good and high quality",
+      "date": "2025-08-23T19:18:37.254Z",
+      "productId": "1"
+    },
+    {
+      "id": "ac41",
+      "user": "Anonymous",
+      "rating": 3,
+      "comment": "Not good",
+      "date": "2025-08-23T19:19:10.389Z",
+      "productId": "1"
+    },
+    {
+      "id": "6ee8",
+      "user": "Anonymous",
+      "rating": 5,
+      "comment": "OK OK",
+      "date": "2025-08-23T19:19:29.189Z",
+      "productId": "1"
+    },
+    {
+      "id": "f83e",
+      "user": "Anonymous",
+      "rating": 1,
+      "comment": "bad",
+      "date": "2025-08-23T19:19:52.505Z",
+      "productId": "1"
+    },
+    {
+      "id": "fa64",
+      "user": "Anonymous",
+      "rating": 5,
+      "comment": "Good",
+      "date": "2025-08-23T19:58:24.183Z",
+      "productId": "3"
+    }
+  ]
+}
